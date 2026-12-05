@@ -1,0 +1,19 @@
+
+{
+  "name": "Projekt Artemis",
+  "short_name": "Artemis",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f2ff",
+  "theme_color": "#c8bee8",
+  "icons": [
+    {
+      "src": "images/artemis-icon.webp",
+      "sizes": "any",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
